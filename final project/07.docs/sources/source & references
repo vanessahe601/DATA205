@@ -1,0 +1,10 @@
+## Sources and References
+
+## Data
+- U.S. Census Bureau. (2024). *American Community Survey 1-Year Public Use Microdata Sample (ACS PUMS).* [Data access](https://www.census.gov/programs-surveys/acs/microdata/access/2024.html) · [User guide and data dictionary](https://www.census.gov/programs-surveys/acs/microdata/documentation/2024.html)
+
+## Tools
+- R Core Team. [R Project](https://www.r-project.org/)
+- Posit. [Tidyverse documentation](https://www.tidyverse.org/)
+- Wickham, H. et al. [ggplot2 documentation](https://ggplot2.tidyverse.org/)
+

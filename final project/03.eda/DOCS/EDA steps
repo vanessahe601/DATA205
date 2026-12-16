@@ -1,0 +1,22 @@
+## Exploratory Data Analysis Steps
+
+### 1. Median Wages by Major
+I compared median annual wages across college majors in Maryland. I ranked the majors by their median wages and selected the eight highest-paying majors for further analysis. A dot plot shows the wage level and ranking of each selected major.
+
+### 2. Median Wages by Sex and Major
+I compared median wages for men and women across the selected majors. A grouped bar chart displays the two sex groups side by side, making differences across majors easier to see. The same major order is used to keep the comparison consistent with the first chart.
+
+### 3. Wage Distributions in Four Majors
+I selected the four majors with the largest sample sizes in Maryland. I used boxplots to compare wage distributions by sex within those majors, and added median labels to show the typical wage in each group. This view also helps reveal spread and potential outliers.
+
+### 4. Wages by Age Group and Sex
+I grouped Maryland respondents into five age categories and calculated median wages for men and women in each group. A line chart shows how the median wage changes across age groups and allows a direct comparison by sex. This helps identify the age groups where wages peak or decline.
+
+### 5. Wage Distributions by State
+I compared wage distributions in Maryland and Virginia for the selected majors. The violin plot shows where wages are more concentrated, while the embedded boxplots summarize the medians and quartiles. Red diamond markers show the mean wage in each state.
+
+### 6. Median Wages by State and Major
+I calculated median wages for each major in each state. These summaries support comparisons of the same majors across Maryland and Virginia. I used the results in my Tableau dashboard.
+
+### 7. Gender Wage Gaps by State and Major
+I calculated the gender wage gap as the male median wage minus the female median wage for each state–major group. I excluded groups with fewer than 10 observations and displayed the remaining gaps in a heatmap. Positive values indicate a higher male median wage, while negative values indicate a higher female median wage.

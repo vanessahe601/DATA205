@@ -7,9 +7,15 @@
 This project examines how wages and employment vary by college major, sex, age, and state. I use 2024 American Community Survey (ACS) PUMS data to compare college graduates in Maryland and Virginia.
 
 ## Research Questions
-- How do median wages differ across eight selected college majors?
-- How do wages vary by sex and age?
-- Which factors are associated with employment?
+- 1. Which of the eight selected college majors have the highest median annual wages in Maryland and Virginia?
+- 2. How do median annual wages for the eight selected majors compare between Maryland and Virginia?
+- 3. How does the median annual wage gap between Maryland and Virginia vary across the eight selected majors?
+- 4. How do median annual wages differ by sex across the eight selected majors in Maryland and Virginia?
+- 5. How do median annual wages vary by age group and sex among college graduates in Maryland?
+- 6. How do median annual wages vary by education level and sex across the eight selected majors in Maryland and Virginia?
+- 7. How does the median annual wage gap between men and women change across age groups in Maryland?
+- 8. Is the mean annual wage significantly different between Maryland and Virginia for the selected majors?
+- 9. How are major, sex, age, education, and state associated with the likelihood of employment among people in the labor force?
 
 ## Data and Methods
 The analysis uses ACS PUMS data for Maryland and Virginia. I clean and filter the data, create visualizations, and use multiple linear regression and logistic regression to examine wage and employment patterns.
